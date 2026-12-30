@@ -22,7 +22,7 @@ New versions are offered on the television itself, under Settings, Update.
 
 ## On a tube
 
-Tvmisu OS drives the Recalbox RGB Dual 2 board with Linux's own display driver and with timings we worked out and measured ourselves. There is no Recalbox software inside. The SCART output is only switched on once the signal has been checked.
+Tvmisu OS drives the Recalbox RGB Dual 2 board with Linux’s own display driver and with timings we worked out and measured ourselves. There is no Recalbox software inside. The SCART output is only switched on once the signal has been checked.
 
 ## If there is no picture
 
