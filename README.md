@@ -20,6 +20,10 @@ You need a Raspberry Pi 5 with 4 GB of memory or more, a microSD card, an HDMI c
 
 New versions are offered on the television itself, under Settings, Update.
 
+## On a tube
+
+Tvmisu OS drives the Recalbox RGB Dual 2 board with Linux's own display driver and with timings we worked out and measured ourselves. There is no Recalbox software inside. The SCART output is only switched on once the signal has been checked.
+
 ## If there is no picture
 
 Take the television off the mains for a minute, then switch on the television first and the Pi after it. Use the HDMI socket next to the power socket. The television has to show Full HD (1080p).
