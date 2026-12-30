@@ -1,0 +1,379 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Genesis Plus GX
+Upstream-Contact: Eke-Eke <ekeeke31@gmail.com>
+Source: https://github.com/ekeeke/Genesis-Plus-GX.git
+Files-Excluded:
+ builds
+ libretro/debian
+ .gitignore
+Disclaimer:
+ This package is not part of the Debian distribution. It is provided in
+ the non-free archive area as a convenience to Debian users.
+ The contents of this package cannot be distributed as part of the Debian
+ distribution because the Genesis Plus Gx Software License does not allow
+ commercial use.
+
+Files: *
+Copyright:
+ 2007-2022 Eke-Eke
+ 1998-2003 Charles MacDonald
+ Some portions copyright Nicola Salmoria and the MAME team. All rights reserved.
+License: non-commercial
+
+Files: core/cart_hw/svp/*
+Copyright: 2008 Grazvydas Ignotas "notaz"
+License: non-commercial-Ignotas
+ Free for non-commercial use.
+ .
+ For commercial use, separate licencing terms must be obtained.
+
+Files: core/debug/*
+Copyright:
+ 2018-2019 DrMefistO
+ 2019 feos
+License: non-commercial
+
+Files: core/m68k/*
+Copyright: 1998-2001 Karl Stenerud <kstenerud@mame.net>
+License: non-commercial-Stenerud
+ The Musashi M680x0 emulator is copyright 1998-2001 Karl Stenerud.
+ .
+ The source code included in this archive is provided AS-IS, free for any
+ non-commercial purpose.
+ .
+ If you build a program using this core, please give credit to the author.
+ .
+ If you wish to use this core in a commercial environment, please contact
+ the author to discuss commercial licensing.
+
+Files:
+ core/ntsc/*
+ core/sound/blip_buf.*
+Copyright:
+ 2008-2013 EkeEke
+ 2003-2009 Shay Green
+License: LGPL-2.1+
+
+Files: core/sound/eq.*
+Copyright: 2006 Neil C / Etanza Systems
+License: public-domain-Neil-Etanza
+ This work is hereby placed in the public domain for all purposes, including
+ use in commercial applications.
+ .
+ The author assumes NO RESPONSIBILITY for any problems caused by the use of
+ this software.
+
+Files: core/sound/opll.h
+Copyright:
+ 2019 Nuke.YKT
+License: non-commercial
+
+Files: core/sound/ym2413.*
+Copyright:
+ 2011 Eke-Eke
+ 2002 Jarek Burczynski
+License: non-commercial
+
+Files: core/sound/ym2612.*
+Copyright:
+ 2006-2012 Eke-Eke
+ 2001, 2002, 2003 Jarek Burczynski
+ 1998 Tatsuyuki Satoh
+License: non-commercial
+
+Files: core/sound/ym3438.*
+Copyright: 2017-2018 Alexey Khokholov (Nuke.YKT)
+License: non-commercial
+
+Files: core/tremor/*
+Copyright: 1994-2002 Xiph.org Foundation
+License: BSD-3-clause-Xiph.org
+Comment: the package uses libvorbis-dev instead, libvorbisidec-dev is
+ not compatible (there's only noisy, upstream use a different version or
+ they changed the code) so use tremor from this folder on platforms that
+ lacks floating point.
+
+Files: core/z80/*
+Copyright: 1998, 1999, 2000 Juergen Buchmueller
+License: non-commercial-Buchmueller
+ - This source code is released as freeware for non-commercial purposes.
+ - You are free to use and redistribute this code in modified or
+   unmodified form, provided you list me in the credits.
+ - If you modify this source code, you must add a notice to each modified
+   source file that it has been changed.  If you're a nice person, you
+   will clearly mark each change too.  :)
+ - If you wish to use this for commercial purposes, please contact me at
+   pullmoll@t-online.de
+ - The author of this copywritten work reserves the right to change the
+   terms of its usage and license at any time, including retroactively
+ - This entire notice must remain in the source code.
+
+Files: gx/*
+Copyright: 2007-2015 Eke-Eke
+License: non-commercial
+
+Files:
+ gx/fileio/fileio.*
+ gx/fileio/file_slot.*
+ gx/gx_audio.c
+ gx/gx_video.c
+ gx/main.c
+Copyright: 2007-2015 Eke-Eke, based on original work from Softdev (2006)
+License: non-commercial
+
+Files: gx/fileio/history.*
+Copyright: 2008-2012 Eke-Eke, based on original code from Martin Disibio (2008)
+License: non-commercial
+
+Files: gx/gui/saveicon.h
+Copyright: Brakken
+License: public-domain-Brakken
+  This file has been put in the public domain by their author
+
+Files: gx/utils/oggplayer.*
+Copyright: 2008 Francisco Muñoz "Hermes"
+License: BSD-3-clause
+
+Files: gx/utils/vi_encoder.*
+Copyright: 2009 Eke-Eke, with some code from libogc (C) Hector Martin
+License: BSD-3-clause
+
+Files:
+ gcw0/unzip.*
+ psp2/unzip.*
+ sdl/unzip.*
+Copyright: 1998 Gilles Vollant
+License: Zlib
+
+Files: libretro/*
+Copyright: 2012-2015 The RetroArch Team
+License: GPL-3+
+Comment: The RetroArch Team: Hans-Kristian Arntzen "Themaister",
+ Daniel De Matteis "Twinaphex" and others,
+ see https://github.com/orgs/libretro/people
+
+Files: libretro/libretro.c libretro/osd.h libretro/scrc32.*
+Copyright:
+ 2012-2016 Daniel De Matteis
+ 2007-2022 Eke-Eke
+License: non-commercial
+
+Files: libretro/libretro-common/*
+Copyright: 2010-2018 The RetroArch Team
+License: Expat
+
+Files: libretro/libretro-common/include/compat/msvc/stdint.h
+Copyright: 2006-2008 Alexander Chemeris
+License: BSD-3-clause
+
+Files: debian/*
+Copyright:
+ 2011-2015 Hunter Kaller (hizzlekizzle) <hunter_kaller@yahoo.com>
+ 2014-2016 Sergio Benjamim (sergio-br2) <sergio_br2@yahoo.com.br>
+License: GPL-3+
+
+Files: debian/libretro-genesisplusgx.metainfo.xml
+Copyright: 2019 Alexander Mikhaylenko
+License: CC0-1.0
+
+Files: debian/genesis_plus_gx.libretro
+Copyright: 2017 Adrien Plazas
+License: GPL-3+
+Comment: This file was copied from
+ https://gitlab.gnome.org/GNOME/gnome-games/tree/libretro/
+
+
+License: non-commercial
+ Unless otherwise explicitly stated, all code in Genesis Plus GX is released
+ under the following license:
+ .
+ Copyright (c) 1998-2003 Charles MacDonald
+ Copyright (c) 2007-2015 Eke-Eke
+ Some portions copyright Nicola Salmoria and the MAME team
+ All rights reserved.
+ .
+ Redistribution and use of this code or any derivative works are permitted
+ provided that the following conditions are met:
+ .
+ * Redistributions may not be sold, nor may they be used in a commercial
+ product or activity.
+ .
+ * Redistributions that are modified from the original source must include the
+ complete source code, including the source code for all components used by a
+ binary built from the modified sources. However, as a special exception, the
+ source code distributed need not include anything that is normally distributed
+ (in either source or binary form) with the major components (compiler, kernel,
+ and so on) of the operating system on which the executable runs, unless that
+ component itself accompanies the executable.
+ .
+ * Redistributions must reproduce the above copyright notice, this list of
+ conditions and the following disclaimer in the documentation and/or other
+ materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+ LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+ CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+ SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+ CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without modification,
+ are permitted provided that the following conditions are met:
+ .
+ 1. Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its contributors
+    may be used to endorse or promote products derived from this software
+    without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+ WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+ (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+License: BSD-3-clause-Xiph.org
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ - Redistributions of source code must retain the above copyright
+ notice, this list of conditions and the following disclaimer.
+ .
+ - Redistributions in binary form must reproduce the above copyright
+ notice, this list of conditions and the following disclaimer in the
+ documentation and/or other materials provided with the distribution.
+ .
+ - Neither the name of the Xiph.org Foundation nor the names of its
+ contributors may be used to endorse or promote products derived from
+ this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION
+ OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+License: CC0-1.0
+ Certain owners wish to permanently relinquish those rights to a Work for
+ the purpose of contributing to a commons of creative, cultural and
+ scientific works ("Commons") that the public can reliably and without
+ fear of later claims of infringement build upon, modify, incorporate in
+ other works, reuse and redistribute as freely as possible in any form
+ whatsoever and for any purposes, including without limitation commercial
+ purposes. These owners may contribute to the Commons to promote the
+ ideal of a free culture and the further production of creative, cultural
+ and scientific works, or to gain reputation or greater distribution for
+ their Work in part through the use and efforts of others.
+ .
+ For these and/or other purposes and motivations, and without any
+ expectation of additional consideration or compensation, the person
+ associating CC0 with a Work (the "Affirmer"), to the extent that he or
+ she is an owner of Copyright and Related Rights in the Work, voluntarily
+ elects to apply CC0 to the Work and publicly distribute the Work under
+ its terms, with knowledge of his or her Copyright and Related Rights in
+ the Work and the meaning and intended legal effect of CC0 on those
+ rights.
+ . .
+ The complete text of the Creative Commons 0 1.0 Universal
+ can be found in `/usr/share/common-licenses/CC0-1.0'.
+
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ THE SOFTWARE.
+
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in '/usr/share/common-licenses/GPL-3'.
+
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public
+ License along with this library; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1335  USA
+ .
+ On Debian systems, the complete text of the GNU Lesser General Public
+ License version 2.1 can be found in '/usr/share/common-licenses/LGPL-2.1'.
+
+
+License: Zlib
+ This software is provided 'as-is', without any express or implied
+ warranty. In no event will the authors be held liable for any damages
+ arising from the use of this software.
+ .
+ Permission is granted to anyone to use this software for any purpose,
+ including commercial applications, and to alter it and redistribute it
+ freely, subject to the following restrictions:
+ .
+ 1. The origin of this software must not be misrepresented; you must not
+    claim that you wrote the original software. If you use this software
+    in a product, an acknowledgement in the product documentation would be
+    appreciated but is not required.
+ 2. Altered source versions must be plainly marked as such, and must not be
+    misrepresented as being the original software.
+ 3. This notice may not be removed or altered from any source distribution.
