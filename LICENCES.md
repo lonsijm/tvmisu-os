@@ -31,7 +31,7 @@ The full texts of the licences are in the folder `licences`.
 | Flycast | Dreamcast | GPL 2 | https://github.com/flyinghead/flycast/tree/b515623c6a88a10b76417891119cbe5c02faee23 |
 | ARMSX2 | PlayStation 2 | GPL 3 | https://github.com/ARMSX2/ARMSX2/tree/6ce63faf30ccf47a8aeac2cf170bbf0a97e8fd1b |
 
-Should one of these links no longer work, write to hi@lonsimai.com and you will get the source.
+Should one of these links no longer work, write to hi@tvmisu.com and you will get the source.
 
 ## Our own small programs, with source
 
